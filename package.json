@@ -1,0 +1,13 @@
+{
+  "name": "openkids-education-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, offline learning activities and printable worksheets for children aged 4 to 9",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

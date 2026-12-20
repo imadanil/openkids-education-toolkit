@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Printable worksheets, OpenKids</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sheets">
+  <main>
+    <div class="controls">
+      <a class="back" href="index.html">All activities</a>
+      <h1>Printable worksheets</h1>
+      <p>Each sheet has a number. Type the same number later to print the same questions again.</p>
+      <form id="choices">
+        <label>Practise
+          <select id="kind">
+            <option value="add">Adding</option>
+            <option value="subtract">Taking away</option>
+            <option value="times">Times tables</option>
+            <option value="clock">Telling the time</option>
+          </select>
+        </label>
+        <label>Level
+          <select id="level">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <label>Sheet number
+          <input id="seed" type="number" min="1" max="9999" step="1" inputmode="numeric">
+        </label>
+        <button type="button" id="new">New questions</button>
+        <button type="button" id="print" class="main">Print sheet and answers</button>
+      </form>
+    </div>
+    <section id="sheet" class="paper" aria-label="Worksheet"></section>
+    <section id="answers" class="paper" aria-label="Answers"></section>
+  </main>
+  <script src="js/core.js"></script>
+  <script src="js/draw.js"></script>
+  <script src="js/worksheets.js"></script>
+</body>
+</html>
